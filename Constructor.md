@@ -3,7 +3,7 @@
 Constructor is awesome! It was developed by System 3 in 1997 and released by Acclaim and is great fun.<br>
 (Ryan from [http://mybrillgamesite.com/projects/cff.php](http://mybrillgamesite.com/projects/cff.php))
 
-All of the information on this site was gathered using Constructor from <gog.com>
+All of the information on this site was gathered using Constructor from <http://gog.com>
 
 ## Files
 
