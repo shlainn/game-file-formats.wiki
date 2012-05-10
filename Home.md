@@ -11,3 +11,4 @@ The purpose of this site is to archive all and any data discovered during variou
 ## Links of various relevance
 * <http://rewiki.regengedanken.de/wiki/Reverse_engineering_hints>  General information
 * <http://www.wxhexeditor.org/>  An excellent cross-platform HEX editor. Mind the TAGging function.
+* <http://www.compuphase.com/flic.htm> An animation file format
