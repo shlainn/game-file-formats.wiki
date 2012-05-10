@@ -1,7 +1,7 @@
 ## Short Description
 
 Constructor is awesome! It was developed by System 3 in 1997 and released by Acclaim and is great fun.<br>
-(from [http://mybrillgamesite.com/projects/cff.php](http://mybrillgamesite.com/projects/cff.php))
+(Ryan from [http://mybrillgamesite.com/projects/cff.php](http://mybrillgamesite.com/projects/cff.php))
 
 ## Files
 
