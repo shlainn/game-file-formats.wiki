@@ -14,7 +14,7 @@ All of the information on this site was gathered using Constructor from <http://
 * **[TEXT.\*](Constructor-TEXT-files)**     Localized game text
 * **[.SPR](Constructor-.SPR-files)**       Sprites
 * **[.SHD](Constructor-.SHD-files)**       Shadows for the Sprites
-* **[.CEL,.FLC](Constructor-CEL-FLC-files)**  Animations and Movies
+* **[.CEL,.FLC](Constructor-CEL-&-FLC-files)**  Animations and Movies
 * **[.EBP](Constructor-EBP-files)**       More Movies
 * **[.WAV](Constructor-WAV-files)**       Sounds
 
