@@ -97,7 +97,7 @@ The values can mean lots of things, but 0830h is the start of a team's HQ. It mu
     3   Blue team
     4   Yellow team
 
-It must also be followed by a value indicating (I think) what skill level that HQ start applies to, but I haven't tested it (It's usually 0). (Directly from <http://www.black-mesa.freeserve.co.uk/>
+It must also be followed by a value indicating (I think) what skill level that HQ start applies to, but I haven't tested it (It's usually 0). (Directly from <http://www.black-mesa.freeserve.co.uk/>)
 
 ## BRSH Chunk
 
