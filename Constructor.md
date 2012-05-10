@@ -8,15 +8,15 @@ All of the information on this site was gathered using Constructor from <http://
 ## Files
 
 * **[.FIL](Constructor-.FIL-files)**       Archive
-* **LEVEL\*.DAT** Level description
-* **SLOT\*.DAT**  Save files
-* **CN.INI**     General game Rules
-* **TEXT.\***     Localized game text
-* **.SPR**       Sprites
-* **.SHD**       Shadows for the Sprites
-* **.CEL,.FLC**  Animations and Movies
-* **.EBP**       More Movies
-* **.WAV**       Sounds
+* **[LEVEL\*.DAT](Constructor-Level-files)** Level description
+* **[SLOT\*.DAT](Constructor-Save-files)**  Save files
+* **[CN.INI](Constructor-CN.INI)**     General game Rules
+* **[TEXT.\*](Constructor-TEXT-files)**     Localized game text
+* **[.SPR](Constructor-.SPR-files)**       Sprites
+* **[.SHD](Constructor-.SHD-files)**       Shadows for the Sprites
+* **[.CEL,.FLC](Constructor-CEL-FLC-files)**  Animations and Movies
+* **[.EBP](Constructor-EBP-files)**       More Movies
+* **[.WAV](Constructor-WAV-files)**       Sounds
 
 
 ## Links
