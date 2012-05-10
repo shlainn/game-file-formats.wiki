@@ -73,6 +73,7 @@ This chunk contains the additional data for the map. It has no header. The data 
     0x04     buildings can be placed here
 
 Other values are rarely observed. It is possible that those are flags of some kind.
+A block of data which contains the same information as the EORD Chunk also appears in [Save Files](Constructor-Save-files). There it is updated to reflect the status of the running game.
 
 ## SPFX Chunk
 
@@ -101,7 +102,6 @@ It must also be followed by a value indicating (I think) what skill level that H
 ## BRSH Chunk
 
 Unknown. WIP.
-
 
 
 
