@@ -95,6 +95,21 @@ The block is terminated by '0xFFFFFFFF' and an uint32
     ...
     0x144    uint32     Health
 
+Character types
+
+    0    Worker
+    1    Foreman
+    2    Repairman
+    4    TenantM
+    5    TenantF
+    7    Baby
+    8    Child
+    9    Teenager
+    
+    12    Thief
+    18    Police
+    22    fires and stuff?
+
 The block is terminated by '0xFFFFFFFF' and an uint32
 
 ## Something 2
