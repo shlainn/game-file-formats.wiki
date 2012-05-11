@@ -19,7 +19,7 @@ The interchange file format (IFF) is a chunked format for storing various kinds 
     0x04   uint32      size     Data size
     0x08   byte[size]  data     Chunk Data
 
-Level files contain one position right at the start where the format is broken by a missing size identifier where the data looks like MAPSCMAP whith no size for the MAPS chunk. All other chunks are according to spec
+The level data is wrapped into a FORM chunk. It's data part consists of a 4 byte subheader "MAPS" and further subchunks which follow the IFF format and have all the level information.
 
 ## CMAP Chunk
 
