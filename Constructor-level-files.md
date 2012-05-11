@@ -1,6 +1,6 @@
 ## Description
 
-LEV01.DAT - LEV05.DAT are level description files for the 5 scenarios in Constructor. They use a (somewhat broken) Interchange File Format (IFF) format. Level files contain information about
+LEV01.DAT - LEV05.DAT are level description files for the 5 scenarios in Constructor. They use the Interchange File Format (IFF) format. Level files contain information about
 
 * the palette (CMAP Chunk)
 * terrain sprites (BLKS Chunk)
