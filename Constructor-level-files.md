@@ -81,8 +81,8 @@ This chunk appears to be for object placement, fixed starting positions and such
 
 The format seems to be:
         
-    multiple times:
     uint16     x       X position on the map
+    multiple times:
     uint16     y       Y position on the map
     uint16     value   can mean different things
     ...
