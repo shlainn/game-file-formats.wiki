@@ -119,12 +119,13 @@ Entries of 236 bytes, each.
     Offset   Type       Description
     --------------------------------------------------------------------------------
     0x000    uint32     ID
-    ...
-    0x08C    uint32     cost
-    0x090    uint32     x position of top right corner
-    0x094    uint32     y position of top right corner
-    0x098    uint32     x position of bottom left corner
-    0x09C    uint32     y position of bottom left corner
-
+    0x004    uint32     x position of top right corner
+    0x008    uint32     y position of top right corner
+    0x00C    uint32     x position of bottom left corner
+    0x010    uint32     y position of bottom left corner
     ....
+    0x048    uint32     name (0000 0490 = JUNGLE, 0000 0491 = Well Blown, 0000 0492 = Hernia Farm)
+    0x04C    uint32     cost
+    ....
+
 And 123 bytes at the end... 
