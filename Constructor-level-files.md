@@ -79,9 +79,10 @@ A block of data which contains the same information as the EORD Chunk also appea
 
 This chunk appears to be for object placement, fixed starting positions and such.
 
-The format seems to   
-    multiple times:
+The format seems to be:
     uint16     x       X position on the map
+    
+    multiple times:
     uint16     y       Y position on the map
     uint16     value   can mean different things
     ...
@@ -98,10 +99,9 @@ The values can mean lots of things, but 0830h is the start of a team's HQ. It mu
 
 It must also be followed by a value indicating (I think) what skill level that HQ start applies to, but I haven't tested it (It's usually 0). (Directly from <http://www.black-mesa.freeserve.co.uk/>)
 
-If the team's HQ is placed on a valid square but there isn't enough room left on the land to build it a random location is used instead.
-
 ## BRSH Chunk
 
 Unknown. WIP.
+
 
 
