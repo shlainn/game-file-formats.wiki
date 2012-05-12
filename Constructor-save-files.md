@@ -112,7 +112,7 @@ Character types
 
 The block is terminated by '0xFFFFFFFF' and an uint32
 
-## Something 2
+## Estate Data
 
 Entries of 236 bytes, each.
 
@@ -120,5 +120,11 @@ Entries of 236 bytes, each.
     --------------------------------------------------------------------------------
     0x000    uint32     ID
     ...
+    0x08C    uint32     cost
+    0x090    uint32     x position of top right corner
+    0x094    uint32     y position of top right corner
+    0x098    uint32     x position of bottom left corner
+    0x09C    uint32     y position of bottom left corner
 
+    ....
 And 123 bytes at the end... 
