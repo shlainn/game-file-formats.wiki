@@ -89,20 +89,21 @@ The format seems to be:
  
     uint16     end     Terminator (FFFFh)
 
-The values can mean lots of things, but 0830h is the start of a team's HQ. It must be followed by a value on the same tile for the team number, which can be:-
+The length of data after 'value' varies depending on the value in 'value'. Here are the known values and their formats:
 
-    0   Council team
-    1   Green team
-    2   Red team
-    3   Blue team
-    4   Yellow team
-
-It must also be followed by a value indicating (I think) what skill level that HQ start applies to, but I haven't tested it (It's usually 0). (Directly from <http://www.black-mesa.freeserve.co.uk/>)
-
+    uint16    0830h     Team's HQ
+    uint16    y check   Must match y position above
+    uint16    Team      The team the HQ belongs to (0 - Council, 1 - Green, 2 - Red, 3 - Blue, 4 - Yellow)
+    uint16    y check   The y position again, must match above
+    uint16    Skill     The skill level of the player (to be confirmed, normally 0) (From <http://www.black-mesa.freeserve.co.uk/>)
+    uint16    unknown   unknown
+    uint16    unknown   unknown
+    uint16    FFFFh     Terminator
 If the team's HQ is placed on a valid square but there isn't enough room left on the land to build it a random location is used instead.
+
+It is possible to place a HQ on a piece of land without the gate touching the pavement. Doing so will make it impossible for anyone to get in or out of the HQ.
 
 ## BRSH Chunk
 
 Unknown. WIP.
-
 
