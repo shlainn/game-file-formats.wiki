@@ -91,7 +91,7 @@ The format seems to be:
 
 The length of data after 'value' varies depending on the value in 'value'. Here are the known values and their formats:
 
-    value:    0830h
+    **value**:    0830h
     desc:     Team's HQ
     following data:
     uint16    y check   Must match y position above
