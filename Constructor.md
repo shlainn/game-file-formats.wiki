@@ -1,7 +1,7 @@
 ## Short Description
 
-Constructor is awesome! It was developed by System 3 in 1997 and released by Acclaim and is great fun.<br>
-(Ryan from [http://mybrillgamesite.com/projects/cff.php](http://mybrillgamesite.com/projects/cff.php))
+Constructor is awesome! It was developed by System 3 in 1997, released by Acclaim and is great fun.<br>
+(Ryan from [http://www.mybrillgamesite.com/projects/?id=92](http://www.mybrillgamesite.com/projects/?id=92))
 
 All of the information on this site was gathered using Constructor from <http://gog.com>
 
