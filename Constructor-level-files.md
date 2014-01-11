@@ -91,9 +91,9 @@ The format seems to be:
 
 The length of data after 'value' varies depending on the value in 'value'. Here are the known values and their formats:
 
-    **value**:    0830h
-    desc:     Team's HQ
-    following data:
+    value:    0830h
+    desc :    Team's HQ
+    data :
     uint16    y check   Must match y position above
     uint16    Team      The team the HQ belongs to (0 - Council, 1 - Green, 2 - Red, 3 - Blue, 4 - Yellow)
     uint16    y check   The y position again, must match above
@@ -101,9 +101,9 @@ The length of data after 'value' varies depending on the value in 'value'. Here 
     uint16    unknown   unknown
     uint16    unknown   unknown
     uint16    FFFFh     Terminator
-If the team's HQ is placed on a valid square but there isn't enough room left on the land to build it a random location is used instead.
-
-It is possible to place a HQ on a piece of land without the gate touching the pavement. Doing so will make it impossible for anyone to get in or out of the HQ.
+    
+    notes:    If the team's HQ is placed on a valid square but there isn't enough room left on the land to build it a random location is used instead.
+              It is possible to place a HQ on a piece of land without the gate touching the pavement. Doing so will make it impossible for anyone to get in or out of the HQ.
 
 ## BRSH Chunk
 
