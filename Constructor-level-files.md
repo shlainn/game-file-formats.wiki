@@ -91,7 +91,9 @@ The format seems to be:
 
 The length of data after 'value' varies depending on the value in 'value'. Here are the known values and their formats:
 
-    uint16    0830h     Team's HQ
+    value:    0830h
+    desc:     Team's HQ
+    following data:
     uint16    y check   Must match y position above
     uint16    Team      The team the HQ belongs to (0 - Council, 1 - Green, 2 - Red, 3 - Blue, 4 - Yellow)
     uint16    y check   The y position again, must match above
