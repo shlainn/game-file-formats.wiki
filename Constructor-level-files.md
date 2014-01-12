@@ -104,6 +104,31 @@ The length of data after 'value' varies depending on the value in 'value'. Here 
     
     notes:    If the team's HQ is placed on a valid square but there isn't enough room left on the land to build it a random location is used instead.
               It is possible to place a HQ on a piece of land without the gate touching the pavement. Doing so will make it impossible for anyone to get in or out of the HQ.
+- - -
+    value:    08FBh
+    desc :    
+    data :
+    uint16    FFFFh     Terminator
+- - -
+    value:    08FCh
+    desc :    Tree
+    data :
+    uint16    FFFFh     Terminator
+- - -
+    value:    08FDh
+    desc :    Tree
+    data :
+    uint16    FFFFh     Terminator
+- - -
+    value:    08FEh
+    desc :    Tree
+    data :
+    uint16    FFFFh     Terminator
+- - -
+    value:    08FFh
+    desc :    Tree
+    data :
+    uint16    FFFFh     Terminator
 
 ## BRSH Chunk
 
