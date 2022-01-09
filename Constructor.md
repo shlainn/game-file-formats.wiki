@@ -1,7 +1,7 @@
 ## Short Description
 
 Constructor is awesome! It was developed by System 3 in 1997, released by Acclaim and is great fun.<br>
-(Ryan from [http://www.mybrillgamesite.com/projects/?id=92](http://www.mybrillgamesite.com/projects/?id=92))
+(Ryan from [http://www.mybrillgamesite.com/projects/constructor-fence-fixer.php](http://www.mybrillgamesite.com/projects/constructor-fence-fixer.php))
 
 All of the information on this site was gathered using Constructor from <http://gog.com>
 
@@ -22,4 +22,4 @@ All of the information on this site was gathered using Constructor from <http://
 ## Links
 
 [http://www.black-mesa.freeserve.co.uk/](http://www.black-mesa.freeserve.co.uk/)<br>
-[http://www.mybrillgamesite.com/projects/?id=92](http://www.mybrillgamesite.com/projects/?id=92)
+[http://www.mybrillgamesite.com/projects/constructor-fence-fixer.php](http://www.mybrillgamesite.com/projects/constructor-fence-fixer.php)
