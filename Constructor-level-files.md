@@ -16,7 +16,7 @@ A lot of the information on this site is taken from <http://www.black-mesa.frees
 The interchange file format (IFF) is a chunked format for storing various kinds of data. Each chunk looks like this:
 
     0x00   char[4]     FourCC   Chunk Identifier
-    0x04   uint32      size     Data size
+    0x04   uint32      size     Data size (Big Endian!!)
     0x08   byte[size]  data     Chunk Data
 
 The level data is wrapped into a FORM chunk. It's data part consists of a 4 byte subheader "MAPS" and further subchunks which follow the IFF format and have all the level information.
