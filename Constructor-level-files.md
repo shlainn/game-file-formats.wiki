@@ -11,6 +11,10 @@ LEV01.DAT - LEV05.DAT are level description files for the 5 scenarios in Constru
 
 A lot of the information on this site is taken from <http://www.black-mesa.freeserve.co.uk/>
 
+## Tools
+
+Terrain sprites and map data from constructor level files can be viewed using [the level viewer in this repository](https://shlainn.github.io/game-file-formats/level.html)
+
 ## IFF Format
 
 The interchange file format (IFF) is a chunked format for storing various kinds of data. Each chunk looks like this:
