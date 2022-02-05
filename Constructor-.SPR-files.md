@@ -15,8 +15,8 @@ Offsets can be 0. In this case no sprite data is present and the entry should be
 
 Each sprite has an 8 byte header
 
-    0x00 uint16        unk1      Unknown
-    0x02 uint16        unk2      Unknown
+    0x00 int16         offsX     X Offset to the origin of the sprite
+    0x02 int16         offsY     Y Offset to the origin of the sprite
     0x04 uint16        width     Sprite width in pixels
     0x06 uint16        height    Sprite height in pixels
 
