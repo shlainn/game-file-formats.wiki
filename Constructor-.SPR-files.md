@@ -24,3 +24,5 @@ After that follows the image data. Transparent areas are RLE-encoded. Any bytes 
 Note that this doesn't apply to FONTS.SPR and MICE.SPR.
 MICE.SPR does not use RLE for transparency, however color 0 is still the transparent color.
 FONTS.SPR still WIP.
+
+Some sprites in HOUSES.SPR are overlayed on the previous sprite to create animations. It is unclear yet if this is indicated anywhere or hardcoded.
