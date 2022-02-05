@@ -12,11 +12,11 @@ TEXT.* files provide localized game texts in 7 languages. The language is specif
 
 The files are encrypted similar to [CN.INI](Constructor-CN.INI) just using different constants. Decryption in pseudocode:
 
-    counter = 0x6b
+    counter = 171
     operand = 0
     for each byte:
         byte += counter
-        byte ^= 0x3a
-        byte += (0x3c - operand)
+        byte ^= 58
+        byte += (131 - operand)
         operand = byte
         counter++
