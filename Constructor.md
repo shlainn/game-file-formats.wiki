@@ -5,6 +5,8 @@ Constructor is awesome! It was developed by System 3 in 1997, released by Acclai
 
 All of the information on this site was gathered using Constructor from <http://gog.com>
 
+[Random Observations](Random-Observations) about Constructor Game data
+
 ## Files
 
 * **[.FIL](Constructor-.FIL-files)**       Archive
