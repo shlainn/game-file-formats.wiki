@@ -20,4 +20,7 @@ Each sprite has an 8 byte header
     0x04 uint16        width     Sprite width in pixels
     0x06 uint16        height    Sprite height in pixels
 
-After that follows the image data. Transparent areas are RLE-encoded. Any bytes with a value of zero are followed by a byte giving the length of the transparent run. Note that this doesn't apply to FONTS.SPR. Bytes with a value > 0 point to palette entries.
+After that follows the image data. Transparent areas are RLE-encoded. Any bytes with a value of zero are followed by a byte giving the length of the transparent run. Bytes with a value > 0 point to palette entries.
+Note that this doesn't apply to FONTS.SPR and MICE.SPR.
+MICE.SPR does not use RLE for transparency, however color 0 is still the transparent color.
+FONTS.SPR still WIP.
