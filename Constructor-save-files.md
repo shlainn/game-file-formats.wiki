@@ -6,14 +6,14 @@ Their format looks like IFF (as used by [Level Files](Constructor-Level-files)) 
 
 The names of save files ranges from SLOT0.DAT - SLOT9.DAT dependant upon the save slot selected in game 
 
-## Header
+## Header Data
 
 Save files start with a 1184 (0x4A0) byte header.
 
     Offset   Type      Description
     --------------------------------------------------------------------------------
     0x000    char[4]   Looks like an FourCC. Always V150
-    0x004    uint32    So this would data size, but no. Always 440848 (0x0006BA10) or 280626688 (0x10BA0600) in Big Endian.
+    0x004    uint32    So this would data size, but no. Always 440848 (0x0006BA10) or 280626688 (0x10BA0600) Big Endian.
     0x008    char[32]  Save game name string. Zero terminated.
     ...
     0x040    uint32    Number of days that have passed in game (aka The Date)
@@ -130,7 +130,7 @@ A level dependant amount of blocks for storing building data. 236 (0xEC) bytes e
     0x04C    uint32     cost
     ....
 
-## Footer
+## Footer Data
 
 And 39 (0x27) bytes at the end. However this may vary, as this section said it was 123 previously!
 
