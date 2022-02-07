@@ -1,67 +1,69 @@
 ## Description
 
-Save game files contain all the information necessary to resume an interrupted game. The format looks like IFF (same as [Level Files](Constructor-Level-files)) but Save files have only one chunk V150 and the size information is... strange.
-The names of save files range from SLOT0.DAT - SLOT9.DAT
+Save files contain all the information necessary to resume an interrupted game.
+
+Their format looks like IFF (as used by [Level Files](Constructor-Level-files)) but Save files have only one chunk, labelled V150, and the size information is... strange.
+
+The names of save files ranges from SLOT0.DAT - SLOT9.DAT dependant upon the save slot selected in game 
 
 ## Header
 
-The save files have a 1184 byte header. Most of it is unknown.
+Save files start with a 1184 (0x4A0) byte header.
 
     Offset   Type      Description
     --------------------------------------------------------------------------------
     0x000    char[4]   Looks like an FourCC. Always V150
-    0x004    uint32    Following that logic this would data size. But no. Always 440848
+    0x004    uint32    Following that logic this would data size, but no. Always 440848 (0x0006BA10) or 280626688 (0x10BA0600) if considered Big Endian.
     0x008    char[32]  Save game name string. Zero terminated.
     ...
-    0x040    uint32    Days since start (aka The Date)
+    0x040    uint32    Number of days that have passed in game (aka The Date)
     ...
     0x114    uint8     Reference to which level file is used (00-04).
     ...
 
 ## Map Data
 
-Next are 3 blocks of map data. 
+Next are 3 blocks of map data.:
 
-The first is like the MAPD chunk in [Level Files](Constructor-Level-files), just updated. 
+* The first is like the MAPD chunk in [Level Files](Constructor-Level-files), just updated. 
 <table>
 <tr><td>Size:</td><td>uint16 * height * width</td></tr>
 </table>
 
-The second is like the EORD chunk in [Level Files](Constructor-Level-files), just updated. 
+* The second is like the EORD chunk in [Level Files](Constructor-Level-files), just updated. 
 <table>
 <tr><td>Size:</td><td>uint8 * height * width</td></tr>
 </table>
 
-The third block is new. It seems to be related to object placement. I call it ObjectMap
+* The third block is new. It seems to be related to object placement. I call it ObjectMap
 <table>
 <tr><td>Size:</td><td>uint16 * height * width</td></tr>
 </table>
 
 ## Player Data
 
-Next up are 5 blocks of 4656 bytes. Details to be completed.
-
+Next up are 5 blocks of 4656 (0x1230) bytes, 1 for the council and 1 for each player:
 
     Offset   Type      Description
     --------------------------------------------------------------------------------
     0x000    uint32    HQ ID (from ObjectMap) 0x6002 = Council, 0x6003 Green, ...
     ...
 
-## Something
+## Unknown Data
 
-3 strange blocks. 
+3 strange blocks:
 
-The first is 592 bytes starting right after player data. It contains player names.
+* The first is 592 bytes starting right after player data. It contains player names.
 
-The second is huge and consists of many UUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUU. And some data. And more UUUUUUUUUUUUUUUUUUUUUUUUUUUUUU.
+* The second is huge and consists of many UUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUU. And some data. And more UUUUUUUUUUUUUUUUUUUUUUUUUUUUUU.
 
-The third has many small numbers. 0x01 - 0x08
-
-WIP.
+* The third has many small numbers. 0x01 - 0x08
 
 ## Building Data
 
-448 bytes each.
+A variable amount of blocks for storing building data. 448 (0x1C0) bytes each.
+
+Terminated when the ID reads '0xFFFFFFFF'.
 
     Offset   Type       Description
     --------------------------------------------------------------------------------
@@ -83,7 +85,9 @@ The block is terminated by '0xFFFFFFFF' and an uint32
 
 ## Character Data
 
-432 bytes each.
+A variable amount of blocks for storing character data. 432 (0x1B0) bytes each.
+
+Terminated when the ID reads '0xFFFFFFFF'.
 
     Offset   Type       Description
     --------------------------------------------------------------------------------
@@ -114,7 +118,7 @@ The block is terminated by '0xFFFFFFFF' and an uint32
 
 ## Estate Data
 
-Entries of 236 bytes, each.
+A level dependant amount of blocks for storing building data. 236 (0xEC) bytes each.
 
     Offset   Type       Description
     --------------------------------------------------------------------------------
@@ -127,5 +131,7 @@ Entries of 236 bytes, each.
     0x048    uint32     name (0000 0490 = JUNGLE, 0000 0491 = Well Blown, 0000 0492 = Hernia Farm)
     0x04C    uint32     cost
     ....
+
+## Footer
 
 And 123 bytes at the end... 
