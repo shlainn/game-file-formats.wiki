@@ -55,6 +55,9 @@ Next up are 5 blocks of 4656 (0x1230) bytes, 1 for the council and 1 for each pl
     Offset   Type      Description
     --------------------------------------------------------------------------------
     0x000    uint32    HQ ID (from ObjectMap) 0x6002 = Council, 0x6003 Green, ...
+                       0000 if player isn't in the game
+    ...
+    0x014    uint32    Money
     ...
 
 ## Unknown Data
