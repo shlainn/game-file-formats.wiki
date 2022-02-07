@@ -23,7 +23,7 @@ Save files start with a 1184 (0x4A0) byte header.
 
 ## Map Data
 
-Next are 3 blocks of map data.:
+Next are 3 blocks of map data:
 
 * The first is like the MAPD chunk in [Level Files](Constructor-Level-files), just updated. 
 <table>
@@ -39,6 +39,8 @@ Next are 3 blocks of map data.:
 <table>
 <tr><td>Size:</td><td>uint16 * width * height</td></tr>
 </table>
+
+For reference, the level sizes are as follows:
 
 <table>
 <tr><th>Level</th><th>Width</th><th>Height</th><th>Size</th></tr>
