@@ -59,9 +59,9 @@ This chunk contains the terrain data for the map. It has a 4 byte header
     0x02   uint16     height   Map Height
 
 <table>
-<tr><th>Level</th><th>Width</th><th>Height</th></tr>
-<tr><td>1, 2, 3</td><td>279</td><td>278</td></tr>
-<tr><td>4, 5</td><td>280</td><td>279</td></tr>
+<tr><th>Level</th><th>Width</th><th>Height</th><th>Size</th></tr>
+<tr><td>1, 2, 3</td><td>279</td><td>278</td><td>77562</td></tr>
+<tr><td>4, 5</td><td>280</td><td>279</td><td>78120</td></tr>
 </table>
 
 After the header are width*height uint16 entries pointing to terrain sprites from the BLKS Chunk. From each uint16, the 12 lower bits are the sprite ID and the 4 highest bits are flags for flipping the bitmap.
