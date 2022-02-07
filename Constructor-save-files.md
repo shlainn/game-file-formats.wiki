@@ -13,7 +13,7 @@ Save files start with a 1184 (0x4A0) byte header.
     Offset   Type      Description
     --------------------------------------------------------------------------------
     0x000    char[4]   Looks like an FourCC. Always V150
-    0x004    uint32    Following that logic this would data size, but no. Always 440848 (0x0006BA10) or 280626688 (0x10BA0600) if considered Big Endian.
+    0x004    uint32    So this would data size, but no. Always 440848 (0x0006BA10) or 280626688 (0x10BA0600) in Big Endian.
     0x008    char[32]  Save game name string. Zero terminated.
     ...
     0x040    uint32    Number of days that have passed in game (aka The Date)
