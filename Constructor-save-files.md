@@ -27,17 +27,23 @@ Next are 3 blocks of map data.:
 
 * The first is like the MAPD chunk in [Level Files](Constructor-Level-files), just updated. 
 <table>
-<tr><td>Size:</td><td>uint16 * height * width</td></tr>
+<tr><td>Size:</td><td>uint16 * width * height</td></tr>
 </table>
 
 * The second is like the EORD chunk in [Level Files](Constructor-Level-files), just updated. 
 <table>
-<tr><td>Size:</td><td>uint8 * height * width</td></tr>
+<tr><td>Size:</td><td>uint8 * width * height</td></tr>
 </table>
 
 * The third block is new. It seems to be related to object placement. I call it ObjectMap
 <table>
-<tr><td>Size:</td><td>uint16 * height * width</td></tr>
+<tr><td>Size:</td><td>uint16 * width * height</td></tr>
+</table>
+
+<table>
+<tr><th>Level</th><th>Width</th><th>Height</th><th>Size</th></tr>
+<tr><td>1, 2, 3</td><td>279</td><td>278</td><td>77562</td></tr>
+<tr><td>4, 5</td><td>280</td><td>279</td><td>78120</td></tr>
 </table>
 
 ## Player Data
