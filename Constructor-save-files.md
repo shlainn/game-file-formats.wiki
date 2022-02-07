@@ -51,7 +51,7 @@ Next up are 5 blocks of 4656 (0x1230) bytes, 1 for the council and 1 for each pl
 
 ## Unknown Data
 
-3 strange blocks:
+Then 3 strange blocks:
 
 * The first is 592 bytes starting right after player data. It contains player names.
 
@@ -63,7 +63,7 @@ Next up are 5 blocks of 4656 (0x1230) bytes, 1 for the council and 1 for each pl
 
 A variable amount of blocks for storing building data. 448 (0x1C0) bytes each.
 
-Terminated when the ID reads '0xFFFFFFFF'.
+Terminated when the ID reads '0xFFFFFFFF' which is then followed by a single uint32.
 
     Offset   Type       Description
     --------------------------------------------------------------------------------
@@ -81,13 +81,11 @@ Terminated when the ID reads '0xFFFFFFFF'.
     0x088    uint32     Current Health
     ...
 
-The block is terminated by '0xFFFFFFFF' and an uint32
-
 ## Character Data
 
 A variable amount of blocks for storing character data. 432 (0x1B0) bytes each.
 
-Terminated when the ID reads '0xFFFFFFFF'.
+Terminated when the ID reads '0xFFFFFFFF' which is then followed by a single uint32.
 
     Offset   Type       Description
     --------------------------------------------------------------------------------
@@ -114,8 +112,6 @@ Character types
     18    Police
     22    fires and stuff?
 
-The block is terminated by '0xFFFFFFFF' and an uint32
-
 ## Estate Data
 
 A level dependant amount of blocks for storing building data. 236 (0xEC) bytes each.
@@ -134,4 +130,6 @@ A level dependant amount of blocks for storing building data. 236 (0xEC) bytes e
 
 ## Footer
 
-And 123 bytes at the end... 
+And 39 (0x27) bytes at the end. However this may vary, as this section said it was 123 previously!
+
+The final 7 bytes read "SYNCCHK".
