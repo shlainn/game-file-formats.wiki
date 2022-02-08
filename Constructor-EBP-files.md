@@ -1,1 +1,1 @@
-Unknown. WIP.
+Unknown Video file format used exclusively in the DOS version of the game.
