@@ -113,15 +113,30 @@ Character types
     0    Worker
     1    Foreman
     2    Repairman
+    3    ?
     4    TenantM
     5    TenantF
+    6    ?
     7    Baby
     8    Child
     9    Teenager
-    
-    12    Thief
-    18    Police
-    22    fires and stuff?
+    10   ?
+    11   ?
+    12   Thief
+    18   Police
+    22   Fires and stuff?
+    ??   Gangster
+    ??   Squatter
+    ??   Psycho
+    ??   Clown
+    ??   Mr Fixit
+    ??   Ghost
+    ??   Thug
+    ??   
+    ??   
+    ??   
+
+
 
 Interestingly, although the character IDs start at 00 and increase by 1 each time, the final 3 are 01E0, 01E1 and 01E2. Probably the 2 council workers that pave the roads and the 1 council worker that blows up sold buildings.
 
