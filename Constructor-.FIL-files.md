@@ -11,7 +11,7 @@ FIL files in the GOG version of Constructor can be accessed by copying the file 
 
 ## Tools
 
-FilEdit 0.61 from <https://web.archive.org/web/20060821132314/http://www.black-mesa.freeserve.co.uk/> can be used to view, extract and create FIL archives. Source is available. All information below were taken from the source of FilEdit
+FilEdit 0.61 from [http://www.black-mesa.freeserve.co.uk/](https://web.archive.org/web/20060821132314/http://www.black-mesa.freeserve.co.uk/) can be used to view, extract and create FIL archives. Source is available. All information below were taken from the source of FilEdit
 
 ## Index Format
 
