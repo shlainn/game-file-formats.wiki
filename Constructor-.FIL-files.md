@@ -3,6 +3,10 @@
 FIL files are the Archive format used in Constructor. 
 At the beginning of the archive there is an index of all files stored. The index is encrypted. After that follows plain file data.
 
+## Location
+
+FIL files in the GOG version of Constructor can be accessed by copying the file "const.gog" (found in the Constructor folder) and renaming it to "const.iso". Then, mount this file and open it to find a selection of self explanatory directories each of which (except a couple) contain a "DATA.FIL" file that can be opened in FilEdit.
+
 ## Tools
 
 FilEdit 0.61 from <http://www.black-mesa.freeserve.co.uk/> can be used to view, extract and create FIL archives. Source is available. All information below were taken from the source of FilEdit
