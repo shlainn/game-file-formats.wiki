@@ -138,11 +138,11 @@ Character types
     ??   Dog
     ??   Delivery Man
 
-Interestingly, although the character IDs start at 00 and increase by 1 each time, the final 3 are 01E0, 01E1 and 01E2. Probably the 2 council workers that pave the roads and the 1 council worker that blows up sold buildings.
+Interestingly, although the character IDs start at 0000 and increase by 1 each time, the final 3 are 01E0, 01E1 and 01E2. (Probably the 2 council workers that pave the roads and the 1 council worker that blows up sold buildings.)
 
 ## Estate Data
 
-A level dependant amount of blocks for storing building data. 236 (0xEC) bytes each.
+A level dependant amount of blocks for storing estate data. 236 (0xEC) bytes each.
 
     Offset   Type       Description
     --------------------------------------------------------------------------------
