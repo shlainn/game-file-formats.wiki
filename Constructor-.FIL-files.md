@@ -7,9 +7,11 @@ At the beginning of the archive there is an index of all files stored. The index
 
 FIL files in the GOG version of Constructor can be accessed by copying the file "const.gog" (found in the Constructor folder) and renaming it to "const.iso". Then, mount this file and open it to find a selection of self explanatory directories each of which (except a couple) contain a "DATA.FIL" file that can be opened in FilEdit.
 
+<a href="https://user-images.githubusercontent.com/1729217/153297393-e4598236-440c-4e5f-9477-a70349412b3d.png"><img src="https://user-images.githubusercontent.com/1729217/153297393-e4598236-440c-4e5f-9477-a70349412b3d.png" alt="drawing" width="500"/></a>
+
 ## Tools
 
-FilEdit 0.61 from <http://www.black-mesa.freeserve.co.uk/> can be used to view, extract and create FIL archives. Source is available. All information below were taken from the source of FilEdit
+FilEdit 0.61 from <https://web.archive.org/web/20060821132314/http://www.black-mesa.freeserve.co.uk/> can be used to view, extract and create FIL archives. Source is available. All information below were taken from the source of FilEdit
 
 ## Index Format
 
