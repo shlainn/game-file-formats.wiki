@@ -106,6 +106,9 @@ Terminated when the ID reads '0xFFFFFFFF' which is then followed by a single uin
     ...
     0x0D8    uint32[2]  Position X/Y
     ...
+    0x0E0    uint32     First Name Index
+    0x0E4    uint32     Last Name Index
+    ...
     0x144    uint32     Health
 
 Character types
