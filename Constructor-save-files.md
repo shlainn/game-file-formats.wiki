@@ -66,7 +66,7 @@ Then 3 strange blocks:
 
 * The first is 592 bytes starting right after player data. It contains player names.
 
-* The second is huge and consists of many UUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUU. And some data. And more UUUUUUUUUUUUUUUUUUUUUUUUUUUUUU.
+* The second is huge and consists of many UUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUU. And 4096 bytes of some data. And more UUUUUUUUUUUUUUUUUUUUUUUUUUUUUU. 22900 bytes in total, it seems.
 
 * The third has many small numbers. 0x01 - 0x08
 
